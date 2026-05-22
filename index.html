@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProspectaWealth · Brandbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --petroleo:#1F3645;
+    --cobre:#C28930;
+    --cobre-dark:#A8761F;
+    --cobre-text:#8B5E0D;
+    --creme:#F5F0E8;
+    --cinza-azul:#6B7B85;
+    --marfim:#FBF8F2;
+    --salvia:#6B8E5A;
+    --salvia-text:#4A6840;
+    --tijolo:#A84C3C;
+    --tijolo-dark:#7A3528;
+
+    --b-subtle:rgba(31,54,69,0.08);
+    --b-default:rgba(31,54,69,0.12);
+    --b-strong:rgba(31,54,69,0.20);
+    --t-muted:rgba(31,54,69,0.55);
+
+    --shadow-1:0 1px 2px rgba(31,54,69,0.04);
+    --shadow-2:0 4px 12px rgba(31,54,69,0.08);
+    --shadow-3:0 12px 32px rgba(31,54,69,0.12);
+
+    --r-xs:3px; --r-sm:4px; --r-md:6px; --r-lg:8px; --r-xl:10px; --r-2xl:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    color:var(--petroleo);
+    background:var(--creme);
+    line-height:1.6;
+    font-size:15px;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  .display{font-family:'Playfair Display',Georgia,serif;letter-spacing:-0.02em;line-height:1.1}
+  .display-italic{font-family:'Playfair Display',Georgia,serif;font-style:italic;color:var(--cobre)}
+  .mono{font-family:'JetBrains Mono','SF Mono',Monaco,monospace;font-variant-numeric:tabular-nums}
+  .overline{font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--cinza-azul)}
+  .caption{font-size:11px;color:var(--cinza-azul);line-height:1.4}
+
+  /* Layout */
+  .container{max-width:1280px;margin:0 auto;padding:0 32px}
+  section{padding:96px 0;position:relative}
+  section.dark{background:var(--petroleo);color:var(--creme)}
+  section.dark .overline{color:var(--cobre)}
+  section.dark .caption{color:rgba(245,240,232,0.6)}
+
+  /* Section header */
+  .section-header{margin-bottom:64px;max-width:780px}
+  .section-tag{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px}
+  .section-tag-dot{width:6px;height:6px;background:var(--cobre);border-radius:50%}
+  .section-h{font-family:'Playfair Display',Georgia,serif;font-size:44px;font-weight:500;letter-spacing:-0.02em;line-height:1.1}
+  .section-h em{font-style:italic;color:var(--cobre);font-weight:500}
+  section.dark .section-h{color:var(--creme)}
+  section.dark .section-h em{color:var(--cobre)}
+  .section-lead{font-size:16px;line-height:1.65;color:var(--t-muted);margin-top:18px;max-width:640px}
+  section.dark .section-lead{color:rgba(245,240,232,0.7)}
+
+  /* Top navigation editorial */
+  .topnav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,240,232,0.82);
+    backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+    border-bottom:0.5px solid var(--b-subtle);
+  }
+  .topnav-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 32px;max-width:1280px;margin:0 auto;
+  }
+  .topnav-brand{display:flex;align-items:center;gap:12px}
+  .topnav-brand-text{font-size:14px;font-weight:500;letter-spacing:-0.01em;color:var(--petroleo)}
+  .topnav-brand-text span{font-weight:300;color:var(--cobre)}
+  .topnav-links{display:flex;gap:28px}
+  .topnav-links a{
+    font-size:12px;color:var(--cinza-azul);text-decoration:none;
+    transition:color 0.2s;
+  }
+  .topnav-links a:hover{color:var(--petroleo)}
+
+  /* HERO */
+  .hero{
+    background:var(--creme);
+    padding:120px 0 96px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .hero-meta{display:flex;align-items:center;gap:10px;margin-bottom:24px}
+  .hero-meta-line{width:32px;height:1px;background:var(--cobre)}
+  .hero-h{font-family:'Playfair Display',Georgia,serif;font-size:88px;font-weight:500;line-height:0.98;letter-spacing:-0.03em}
+  .hero-h em{font-style:italic;color:var(--cobre);font-weight:500}
+  .hero-sub{font-size:17px;line-height:1.7;color:var(--t-muted);margin-top:32px;max-width:480px}
+  .hero-stamp{
+    margin-top:48px;display:inline-flex;align-items:center;gap:14px;
+    padding:14px 20px;border:0.5px solid var(--b-default);
+    border-radius:var(--r-md);background:var(--marfim);
+  }
+  .hero-stamp-label{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--cinza-azul);font-weight:500}
+  .hero-stamp-val{font-family:'Playfair Display',serif;font-style:italic;font-size:16px;color:var(--petroleo);font-weight:500}
+
+  /* Logo SVG container */
+  .hero-logo-stage{
+    background:var(--marfim);border:0.5px solid var(--b-default);
+    border-radius:var(--r-2xl);padding:64px;display:flex;flex-direction:column;align-items:center;
+    box-shadow:var(--shadow-2);
+  }
+  .hero-symbol{width:200px;height:200px}
+  .hero-wordmark{margin-top:32px;display:flex;align-items:center;gap:18px}
+  .hero-wordmark-text{font-size:28px;font-weight:500;letter-spacing:-0.015em;color:var(--petroleo)}
+  .hero-wordmark-text span{font-weight:300;color:var(--cobre)}
+  .hero-tagline-stage{
+    margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;
+    color:var(--cinza-azul);font-weight:500;
+  }
+
+  /* About — editorial */
+  .about{background:var(--marfim)}
+  .about-grid{display:grid;grid-template-columns:240px 1fr;gap:80px;align-items:start}
+  .about-label{padding-top:8px}
+  .about-text p{font-size:21px;line-height:1.55;color:var(--petroleo);margin-bottom:24px;font-weight:300}
+  .about-text p em{font-family:'Playfair Display',serif;font-style:italic;color:var(--cobre);font-weight:500}
+  .about-tags{margin-top:40px;display:flex;flex-wrap:wrap;gap:8px}
+  .about-tag{
+    padding:6px 14px;border:0.5px solid var(--b-default);border-radius:999px;
+    font-size:11px;color:var(--cinza-azul);background:var(--creme);
+  }
+
+  /* Process — bloco horizontal de etapas */
+  .process-track{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+  .process-card{
+    background:rgba(245,240,232,0.06);border:0.5px solid rgba(245,240,232,0.12);
+    border-radius:var(--r-lg);padding:24px 18px;min-height:140px;display:flex;flex-direction:column;justify-content:space-between;
+  }
+  .process-num{font-family:'Playfair Display',serif;font-size:13px;color:var(--cobre);font-style:italic;font-weight:500}
+  .process-title{font-size:13px;font-weight:500;color:var(--creme);line-height:1.35;margin-top:8px}
+  .process-desc{font-size:11px;color:rgba(245,240,232,0.55);line-height:1.5;margin-top:auto}
+
+  /* Palette */
+  .palette-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:48px}
+  .swatch{display:flex;flex-direction:column}
+  .swatch-color{height:200px;border-radius:var(--r-xl);position:relative;overflow:hidden}
+  .swatch-color.has-border{border:0.5px solid var(--b-default)}
+  .swatch-label{
+    position:absolute;bottom:14px;left:16px;
+    font-size:10px;font-weight:500;letter-spacing:0.10em;text-transform:uppercase;
+  }
+  .swatch-label.light{color:var(--creme)}
+  .swatch-label.dark{color:var(--petroleo)}
+  .swatch-meta{margin-top:14px}
+  .swatch-name{font-size:13px;font-weight:500;color:var(--petroleo)}
+  .swatch-hex{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--cinza-azul);margin-top:3px;text-transform:lowercase}
+  .swatch-use{font-size:11px;color:var(--cinza-azul);margin-top:6px;line-height:1.5}
+
+  .palette-functional{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .func-swatch{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:var(--r-lg);background:var(--marfim);border:0.5px solid var(--b-subtle)}
+  .func-block{width:48px;height:48px;border-radius:var(--r-sm);flex-shrink:0}
+  .func-meta-name{font-size:13px;font-weight:500;color:var(--petroleo)}
+  .func-meta-hex{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--cinza-azul);margin-top:2px}
+  .func-meta-use{font-size:11px;color:var(--cinza-azul);margin-top:6px}
+
+  /* Typography section */
+  .type-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-bottom:64px}
+  .type-card{background:var(--marfim);border:0.5px solid var(--b-subtle);border-radius:var(--r-xl);padding:32px 28px}
+  .type-tag{font-size:10px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--cobre)}
+  .type-sample{margin-top:18px;font-size:48px;color:var(--petroleo);line-height:1}
+  .type-sample-display{font-family:'Playfair Display',serif;font-weight:500;letter-spacing:-0.02em}
+  .type-sample-body{font-family:'Inter',sans-serif;font-weight:500;letter-spacing:-0.02em}
+  .type-sample-mono{font-family:'JetBrains Mono',monospace;font-weight:500;letter-spacing:-0.02em;font-size:36px}
+  .type-sub{margin-top:8px;font-size:16px;color:var(--cinza-azul);font-family:inherit;font-weight:400}
+  .type-sub-italic{font-family:'Playfair Display',serif;font-style:italic;color:var(--cobre);font-weight:500}
+  .type-desc{margin-top:24px;font-size:12px;color:var(--cinza-azul);line-height:1.6;border-top:0.5px solid var(--b-subtle);padding-top:18px}
+  .type-use-label{font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--cinza-azul);margin-top:18px}
+  .type-use-text{font-size:12px;color:var(--petroleo);margin-top:6px;line-height:1.6}
+
+  /* Type scale table */
+  .type-scale{background:var(--marfim);border:0.5px solid var(--b-subtle);border-radius:var(--r-xl);padding:32px;margin-bottom:48px}
+  .type-scale-row{display:grid;grid-template-columns:120px 100px 1fr;gap:24px;padding:14px 0;border-bottom:0.5px solid var(--b-subtle);align-items:baseline}
+  .type-scale-row:last-child{border-bottom:none}
+  .type-scale-name{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--cinza-azul)}
+  .type-scale-size{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--cinza-azul)}
+
+  /* Hierarchy live example */
+  .type-example{background:var(--marfim);border:0.5px solid var(--b-subtle);border-radius:var(--r-xl);padding:48px 40px}
+
+  /* Component samples */
+  .comp-row{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
+  .comp-box{background:var(--marfim);border:0.5px solid var(--b-subtle);border-radius:var(--r-xl);padding:28px}
+  .comp-tag{font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--cobre);margin-bottom:18px}
+  .comp-stage{padding:32px 24px;background:var(--creme);border-radius:var(--r-lg);display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;min-height:120px}
+  .comp-stage.dark{background:var(--petroleo)}
+  .comp-note{margin-top:18px;font-size:12px;color:var(--cinza-azul);line-height:1.6;border-top:0.5px solid var(--b-subtle);padding-top:16px}
+
+  /* Buttons */
+  .btn{
+    font-family:'Inter',sans-serif;font-size:13px;font-weight:500;letter-spacing:0.02em;
+    padding:10px 20px;border:none;border-radius:var(--r-md);cursor:pointer;
+    transition:background 0.15s,border-color 0.15s,color 0.15s;
+    display:inline-flex;align-items:center;gap:8px;
+  }
+  .btn-primary{background:var(--cobre);color:var(--marfim)}
+  .btn-primary:hover{background:var(--cobre-dark)}
+  .btn-secondary{background:transparent;color:var(--petroleo);border:0.5px solid var(--b-strong)}
+  .btn-secondary:hover{border-color:rgba(31,54,69,0.5);background:rgba(31,54,69,0.03)}
+  .btn-ghost{background:transparent;color:var(--petroleo);padding:8px 12px}
+  .btn-ghost:hover{background:rgba(31,54,69,0.05)}
+  .btn-destructive{background:transparent;color:var(--tijolo-dark);border:0.5px solid rgba(168,76,60,0.4)}
+  .btn-destructive:hover{background:rgba(168,76,60,0.08)}
+
+  /* Badges */
+  .badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:500;padding:3px 8px;border-radius:10px}
+  .badge-icp{font-size:10px;color:var(--cobre);letter-spacing:0.12em;text-transform:uppercase;background:transparent;padding:0}
+  .badge-success{color:var(--salvia-text);background:rgba(107,142,90,0.10);border:0.5px solid rgba(107,142,90,0.30)}
+  .badge-success-dot{width:5px;height:5px;border-radius:50%;background:var(--salvia)}
+  .badge-warn{color:var(--cobre-text);background:rgba(194,137,48,0.10);border:0.5px solid rgba(194,137,48,0.30)}
+  .badge-error{color:var(--tijolo-dark);background:rgba(168,76,60,0.10);border:0.5px solid rgba(168,76,60,0.30)}
+  .badge-cobre{color:var(--cobre);background:rgba(194,137,48,0.10);border:0.5px solid rgba(194,137,48,0.25);letter-spacing:0.08em;text-transform:uppercase}
+
+  /* Inputs */
+  .inp{
+    background:var(--marfim);border:0.5px solid rgba(31,54,69,0.15);border-radius:var(--r-md);
+    padding:10px 14px;font-family:'Inter',sans-serif;font-size:13px;color:var(--petroleo);
+    width:240px;
+  }
+  .inp::placeholder{color:rgba(31,54,69,0.4)}
+  .inp.mono{font-family:'JetBrains Mono',monospace}
+
+  /* Depth visualization */
+  .depth-stack{position:relative;height:360px;display:flex;align-items:center;justify-content:center;background:var(--creme);border-radius:var(--r-xl);overflow:hidden}
+  .depth-card{
+    position:absolute;background:var(--marfim);border:0.5px solid var(--b-default);
+    border-radius:var(--r-xl);padding:20px;width:280px;
+  }
+  .depth-c0{transform:rotate(-3deg) translateX(-90px);box-shadow:var(--shadow-1)}
+  .depth-c1{transform:rotate(0deg);box-shadow:var(--shadow-2)}
+  .depth-c2{transform:rotate(3deg) translateX(90px);box-shadow:var(--shadow-3)}
+  .depth-label{font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:var(--cinza-azul);font-weight:500}
+  .depth-value{font-family:'Playfair Display',serif;font-size:22px;color:var(--petroleo);font-weight:500;margin-top:4px;letter-spacing:-0.02em}
+
+  /* Glass example */
+  .glass-stage{
+    position:relative;height:340px;border-radius:var(--r-xl);overflow:hidden;
+    background:linear-gradient(135deg, #1F3645 0%, #2E4A5C 100%);
+    display:flex;align-items:center;justify-content:center;padding:32px;
+  }
+  .glass-stage::before{
+    content:"";position:absolute;width:280px;height:280px;border-radius:50%;
+    background:radial-gradient(circle, var(--cobre) 0%, transparent 70%);
+    opacity:0.25;top:-80px;right:-60px;
+  }
+  .glass-stage::after{
+    content:"";position:absolute;width:380px;height:380px;border-radius:50%;
+    background:radial-gradient(circle, var(--salvia) 0%, transparent 70%);
+    opacity:0.18;bottom:-140px;left:-100px;
+  }
+  .glass-card{
+    position:relative;z-index:2;
+    background:rgba(245,240,232,0.08);
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+    border:0.5px solid rgba(245,240,232,0.18);
+    border-radius:var(--r-xl);padding:24px 28px;width:100%;max-width:420px;
+  }
+  .glass-card-label{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(245,240,232,0.7);font-weight:500}
+  .glass-card-value{font-family:'Playfair Display',serif;font-size:32px;color:var(--creme);font-weight:500;margin-top:8px;letter-spacing:-0.02em}
+  .glass-card-meta{font-size:12px;color:rgba(245,240,232,0.6);margin-top:6px}
+
+  /* Cultivar/Evitar */
+  .ce-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .ce-card{background:var(--marfim);border-radius:var(--r-xl);padding:28px;position:relative}
+  .ce-card-evitar{border:0.5px solid rgba(168,76,60,0.25)}
+  .ce-card-cultivar{border:0.5px solid rgba(107,142,90,0.30)}
+  .ce-tag{position:absolute;top:18px;right:22px;font-size:9px;font-weight:600;letter-spacing:0.12em}
+  .ce-tag-evitar{color:var(--tijolo)}
+  .ce-tag-cultivar{color:var(--salvia)}
+  .ce-h{font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase}
+  .ce-h-evitar{color:var(--tijolo)}
+  .ce-h-cultivar{color:var(--salvia)}
+  .ce-sub{font-family:'Playfair Display',serif;font-style:italic;font-size:13px;color:var(--cinza-azul);margin-top:4px}
+  .ce-demo{padding:28px 20px;margin-top:20px;border-radius:var(--r-lg);display:flex;align-items:center;justify-content:center;gap:16px;min-height:96px}
+  .ce-demo-light{background:var(--creme)}
+  .ce-demo-bad-glass{
+    background:linear-gradient(135deg,#FFB6E1 0%,#B5DEFF 50%,#C7B5FF 100%);
+  }
+  .ce-demo-good-glass{background:var(--petroleo)}
+  .ce-note{margin-top:16px;font-size:12px;color:var(--cinza-azul);line-height:1.6;border-top:0.5px solid var(--b-subtle);padding-top:14px}
+
+  /* Bad demo elements */
+  .bad-button{
+    background:linear-gradient(180deg,#8B5CF6 0%,#7C3AED 100%);border:none;color:white;
+    font-size:13px;font-weight:600;padding:9px 16px;border-radius:8px;
+    box-shadow:0 4px 14px rgba(139,92,246,0.4);
+  }
+  .bad-icon{stroke:var(--petroleo);stroke-width:1.5;fill:none}
+  .bad-empty{text-align:center}
+  .bad-empty-emoji{font-size:48px}
+  .bad-empty-h{font-size:14px;font-weight:600;color:var(--petroleo);margin-top:10px}
+  .bad-empty-p{font-size:11px;color:var(--cinza-azul);margin-top:4px}
+
+  /* Good demo elements */
+  .good-empty{text-align:left;padding-left:18px;border-left:2px solid var(--cobre);max-width:240px}
+  .good-empty-h{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--petroleo);line-height:1.4}
+  .good-empty-p{font-size:11px;color:var(--cinza-azul);margin-top:8px;line-height:1.6}
+
+  /* GAZZONI CARD - real mockup */
+  .gz-card{
+    background:var(--marfim);border:0.5px solid var(--b-default);border-radius:var(--r-2xl);
+    overflow:hidden;box-shadow:var(--shadow-2);
+  }
+  .gz-bar{
+    padding:12px 24px;background:rgba(107,142,90,0.08);border-bottom:0.5px solid rgba(107,142,90,0.20);
+    display:flex;align-items:center;gap:10px;
+  }
+  .gz-bar-icon{width:18px;height:18px;border-radius:50%;background:var(--salvia);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .gz-bar-text{font-size:12px;color:var(--petroleo);flex:1}
+  .gz-bar-text b{font-weight:500}
+  .gz-bar-link{font-size:11px;color:var(--cinza-azul);cursor:pointer}
+
+  .gz-header{padding:28px 32px;border-bottom:0.5px solid var(--b-subtle)}
+  .gz-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .gz-name{font-family:'Playfair Display',serif;font-size:34px;font-weight:500;letter-spacing:-0.02em;color:var(--petroleo);line-height:1.05}
+  .gz-tagline{font-family:'Playfair Display',serif;font-style:italic;font-size:18px;color:var(--cobre);margin-top:4px;font-weight:500}
+  .gz-location{font-size:13px;color:var(--cinza-azul);margin-top:10px}
+  .gz-header-right{text-align:right}
+  .gz-header-flex{display:flex;justify-content:space-between;align-items:flex-start;gap:32px}
+  .gz-capital{font-family:'Playfair Display',serif;font-size:28px;color:var(--petroleo);font-weight:500;letter-spacing:-0.02em;line-height:1}
+  .gz-capital span{font-family:'Inter',sans-serif;font-size:13px;color:var(--cinza-azul);margin-left:3px;font-weight:400}
+  .gz-capital-label{font-size:10px;letter-spacing:0.10em;text-transform:uppercase;color:var(--cinza-azul);margin-top:6px;font-weight:500}
+
+  .gz-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:24px 32px;border-bottom:0.5px solid var(--b-subtle)}
+  .gz-metric{background:rgba(255,255,255,0.5);border:0.5px solid rgba(31,54,69,0.06);border-radius:var(--r-lg);padding:14px 16px}
+  .gz-metric-v{font-family:'Playfair Display',serif;font-size:22px;color:var(--petroleo);font-weight:500;letter-spacing:-0.02em;line-height:1}
+  .gz-metric-v.gold{color:var(--cobre)}
+  .gz-metric-v.green{color:var(--salvia)}
+  .gz-metric-l{font-size:10px;letter-spacing:0.06em;text-transform:uppercase;color:var(--cinza-azul);margin-top:6px;font-weight:500}
+
+  .gz-contact{padding:20px 32px;background:rgba(255,255,255,0.4);border-bottom:0.5px solid var(--b-subtle)}
+  .gz-contact-row{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+  .gz-avatar{
+    width:40px;height:40px;border-radius:50%;
+    background:linear-gradient(135deg,var(--cobre) 0%, var(--cobre-dark) 100%);
+    display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;
+    color:var(--marfim);font-size:14px;font-weight:500;flex-shrink:0;
+  }
+  .gz-contact-meta{flex:1}
+  .gz-contact-name{font-size:14px;font-weight:500;color:var(--petroleo)}
+  .gz-contact-role{font-size:12px;color:var(--cinza-azul);margin-top:2px}
+  .gz-contact-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:14px;color:var(--cinza-azul);line-height:1.55;padding-left:54px;margin-top:6px}
+
+  .gz-footer{padding:18px 32px;display:flex;align-items:center;gap:12px}
+  .gz-footer-info{flex:1;display:flex;justify-content:flex-end;align-items:center;gap:6px;font-size:11px;color:var(--cinza-azul)}
+  .gz-footer-dot{width:4px;height:4px;border-radius:50%;background:var(--cinza-azul)}
+
+  /* GAZZONI DOSSIE - second mockup, longer */
+  .dossie{display:grid;grid-template-columns:300px 1fr;gap:32px;margin-top:32px}
+  .dossie-side{
+    background:var(--marfim);border:0.5px solid var(--b-default);border-radius:var(--r-xl);padding:24px;
+    position:sticky;top:24px;height:fit-content;
+  }
+  .dossie-side-h{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--cobre);font-weight:500;margin-bottom:14px}
+  .dossie-side-item{padding:8px 0;font-size:12px;color:var(--cinza-azul);border-bottom:0.5px solid var(--b-subtle);cursor:pointer}
+  .dossie-side-item:last-child{border-bottom:none}
+  .dossie-side-item.active{color:var(--petroleo);font-weight:500}
+
+  .dossie-content{display:flex;flex-direction:column;gap:24px}
+  .dossie-block{background:var(--marfim);border:0.5px solid var(--b-default);border-radius:var(--r-xl);padding:32px}
+  .dossie-block h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--petroleo);font-weight:500;letter-spacing:-0.01em;margin-bottom:8px}
+  .dossie-block h3 em{font-style:italic;color:var(--cobre)}
+  .dossie-block p{font-size:14px;color:var(--petroleo);line-height:1.7;margin-bottom:12px}
+  .dossie-block .lead{font-family:'Playfair Display',serif;font-style:italic;font-size:17px;line-height:1.6;color:var(--cinza-azul);margin:18px 0}
+
+  /* Company card */
+  .biz-card{
+    background:rgba(255,255,255,0.5);border:0.5px solid var(--b-subtle);border-left:2px solid var(--cobre);
+    border-radius:var(--r-lg);padding:20px;margin-bottom:14px;
+  }
+  .biz-name{font-family:'Playfair Display',serif;font-size:18px;color:var(--petroleo);font-weight:500;letter-spacing:-0.01em}
+  .biz-cnpj{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--cinza-azul);margin-top:4px}
+  .biz-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+  .biz-stat-l{font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--cinza-azul);font-weight:500}
+  .biz-stat-v{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--petroleo);font-weight:500;margin-top:4px}
+  .biz-desc{font-size:13px;color:var(--cinza-azul);margin-top:14px;line-height:1.6;padding-top:14px;border-top:0.5px solid var(--b-subtle)}
+
+  /* Timeline */
+  .timeline{position:relative;padding-left:32px}
+  .timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:1px;background:var(--b-default)}
+  .timeline-item{position:relative;margin-bottom:24px}
+  .timeline-item::before{content:"";position:absolute;left:-32px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--cobre);border:3px solid var(--marfim)}
+  .timeline-year{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--cobre);font-weight:500;letter-spacing:0.05em}
+  .timeline-h{font-family:'Playfair Display',serif;font-size:16px;color:var(--petroleo);font-weight:500;margin-top:4px;letter-spacing:-0.01em}
+  .timeline-p{font-size:13px;color:var(--cinza-azul);line-height:1.6;margin-top:8px}
+
+  /* Family tree */
+  .ftree{display:flex;flex-direction:column;gap:20px;padding:8px 0}
+  .ftree-row{}
+  .ftree-row-h{font-size:11px;color:var(--cinza-azul);letter-spacing:0.05em;margin-bottom:10px}
+  .ftree-members{display:flex;flex-wrap:wrap;gap:10px}
+  .ftree-pill{
+    display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;
+    background:var(--creme);border:0.5px solid var(--b-subtle);border-radius:999px;
+  }
+  .ftree-avatar{
+    width:24px;height:24px;border-radius:50%;
+    background:var(--cinza-azul);color:var(--marfim);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Playfair Display',serif;font-size:10px;font-weight:500;
+  }
+  .ftree-avatar.gen2{background:var(--cobre)}
+  .ftree-pill-name{font-size:12px;color:var(--petroleo);font-weight:500}
+
+  /* Tom de voz table */
+  .voice-table{background:var(--marfim);border:0.5px solid var(--b-subtle);border-radius:var(--r-xl);overflow:hidden}
+  .voice-row{display:grid;grid-template-columns:140px 1fr 1fr;border-bottom:0.5px solid var(--b-subtle)}
+  .voice-row:last-child{border-bottom:none}
+  .voice-row.header{background:var(--creme)}
+  .voice-cell{padding:14px 20px;font-size:13px;color:var(--petroleo);line-height:1.55}
+  .voice-cell.label{font-size:11px;color:var(--cinza-azul);letter-spacing:0.06em;font-weight:500;background:rgba(31,54,69,0.02)}
+  .voice-cell.wrong{color:var(--tijolo-dark);font-family:'Inter',sans-serif}
+  .voice-cell.wrong::before{content:"× ";color:var(--tijolo);font-weight:600}
+  .voice-cell.right{font-family:'Playfair Display',serif;font-style:italic;color:var(--petroleo)}
+  .voice-cell.right::before{content:"✓ ";color:var(--salvia);font-weight:600;font-family:'Inter',sans-serif;font-style:normal}
+
+  /* Glossary */
+  .gloss-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .gloss-card{background:var(--marfim);border:0.5px solid var(--b-subtle);border-radius:var(--r-lg);padding:18px 22px}
+  .gloss-term{font-family:'Playfair Display',serif;font-size:17px;color:var(--petroleo);font-weight:500;letter-spacing:-0.01em}
+  .gloss-def{font-size:13px;color:var(--cinza-azul);margin-top:6px;line-height:1.55}
+
+  /* Checklist */
+  .check-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
+  .check-block{background:rgba(245,240,232,0.04);border:0.5px solid rgba(245,240,232,0.10);border-radius:var(--r-xl);padding:28px}
+  .check-h{font-family:'Playfair Display',serif;font-style:italic;font-size:18px;color:var(--cobre);font-weight:500;margin-bottom:18px}
+  .check-list{list-style:none;padding:0}
+  .check-list li{
+    padding:8px 0 8px 26px;font-size:13px;color:rgba(245,240,232,0.85);line-height:1.5;position:relative;
+    border-bottom:0.5px solid rgba(245,240,232,0.06);
+  }
+  .check-list li:last-child{border-bottom:none}
+  .check-list li::before{
+    content:"";position:absolute;left:0;top:13px;width:14px;height:14px;
+    border:1px solid rgba(245,240,232,0.4);border-radius:3px;
+  }
+
+  /* Footer */
+  footer{padding:64px 0 48px;background:var(--petroleo);color:var(--creme);border-top:0.5px solid rgba(245,240,232,0.08)}
+  .footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .footer-tagline{font-family:'Playfair Display',serif;font-style:italic;font-size:22px;color:var(--cobre);font-weight:500}
+  .footer-meta{text-align:right;font-size:11px;color:rgba(245,240,232,0.55);line-height:1.7}
+  .footer-meta b{color:var(--creme);font-weight:500}
+
+  /* Helper utilities */
+  .spacer-sm{height:24px}
+  .spacer-md{height:48px}
+  .spacer-lg{height:96px}
+  .divider{border:none;border-top:0.5px solid var(--b-subtle);margin:48px 0}
+
+  /* Filosofia em uma frase */
+  .quote-block{
+    background:var(--marfim);border-left:3px solid var(--cobre);
+    padding:40px 48px;border-radius:0 var(--r-xl) var(--r-xl) 0;margin-top:32px;
+  }
+  .quote-block p{
+    font-family:'Playfair Display',serif;font-style:italic;font-size:22px;color:var(--petroleo);
+    line-height:1.5;letter-spacing:-0.01em;font-weight:500;
+  }
+  .quote-block cite{
+    display:block;margin-top:18px;font-size:11px;color:var(--cinza-azul);
+    letter-spacing:0.08em;text-transform:uppercase;font-style:normal;font-weight:500;
+  }
+
+  /* Logo applications */
+  .logo-apps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  .logo-app{border:0.5px solid var(--b-default);border-radius:var(--r-xl);padding:36px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;min-height:240px;justify-content:center}
+  .logo-app.creme{background:var(--creme)}
+  .logo-app.marfim{background:var(--marfim)}
+  .logo-app.petroleo{background:var(--petroleo)}
+  .logo-app.cobre{background:var(--cobre)}
+  .logo-app-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;font-weight:500;margin-top:12px}
+  .logo-app.creme .logo-app-label,.logo-app.marfim .logo-app-label{color:var(--cinza-azul)}
+  .logo-app.petroleo .logo-app-label,.logo-app.cobre .logo-app-label{color:rgba(245,240,232,0.7)}
+
+  /* Iconography */
+  .icon-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:32px}
+  .icon-cell{background:var(--marfim);border:0.5px solid var(--b-subtle);border-radius:var(--r-lg);padding:24px 12px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+  .icon-name{font-size:10px;color:var(--cinza-azul);letter-spacing:0.04em}
+
+</style>
+</head>
+<body>
+
+<!-- ===== TOP NAV ===== -->
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="topnav-brand">
+      <svg width="22" height="22" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <line x1="14" y1="60" x2="34" y2="60" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+        <line x1="86" y1="60" x2="106" y2="60" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+        <line x1="60" y1="14" x2="60" y2="24" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+        <line x1="60" y1="96" x2="60" y2="106" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+        <g transform="translate(60 60)">
+          <circle cx="0" cy="-20" r="13" fill="none" stroke="#1F3645" stroke-width="6"/>
+          <line x1="0" y1="-7" x2="0" y2="22" stroke="#1F3645" stroke-width="6" stroke-linecap="square"/>
+          <polyline points="-20,10 -10,30 -2,14 6,30 16,10" fill="none" stroke="#1F3645" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+        </g>
+      </svg>
+      <div class="topnav-brand-text">Prospecta<span>Wealth</span> · Brandbook</div>
+    </div>
+    <div class="topnav-links">
+      <a href="#about">Filosofia</a>
+      <a href="#colors">Cores</a>
+      <a href="#type">Tipografia</a>
+      <a href="#components">Componentes</a>
+      <a href="#aplicacoes">Aplicações</a>
+      <a href="#voice">Tom de voz</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-meta">
+          <span class="hero-meta-line"></span>
+          <span class="overline">Manual de Marca · v1.0 · maio 2026</span>
+        </div>
+        <h1 class="hero-h">Prospecta<em>Wealth.</em></h1>
+        <p class="hero-sub">Sistema de inteligência patrimonial que transforma fragmentos de dados públicos em retrato completo de famílias e patrimônios. Este documento é o manual de marca consultável — fonte de verdade para qualquer material produzido pelo produto, equipe ou IA.</p>
+        <div class="hero-stamp">
+          <div>
+            <div class="hero-stamp-label">Tagline oficial</div>
+            <div class="hero-stamp-val">"Onde o patrimônio se revela."</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-logo-stage">
+        <svg class="hero-symbol" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <line x1="14" y1="60" x2="34" y2="60" stroke="#1F3645" stroke-width="2" stroke-linecap="square"/>
+          <line x1="86" y1="60" x2="106" y2="60" stroke="#1F3645" stroke-width="2" stroke-linecap="square"/>
+          <line x1="60" y1="14" x2="60" y2="24" stroke="#1F3645" stroke-width="2" stroke-linecap="square"/>
+          <line x1="60" y1="96" x2="60" y2="106" stroke="#1F3645" stroke-width="2" stroke-linecap="square"/>
+          <g transform="translate(60 60)">
+            <circle cx="0" cy="-20" r="13" fill="none" stroke="#1F3645" stroke-width="5"/>
+            <line x1="0" y1="-7" x2="0" y2="22" stroke="#1F3645" stroke-width="5" stroke-linecap="square"/>
+            <polyline points="-20,10 -10,30 -2,14 6,30 16,10" fill="none" stroke="#1F3645" stroke-width="5" stroke-linejoin="miter" stroke-linecap="square"/>
+          </g>
+        </svg>
+        <div class="hero-wordmark">
+          <div class="hero-wordmark-text">Prospecta<span>Wealth</span></div>
+        </div>
+        <div class="hero-tagline-stage">Patrimonial Intelligence</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT / FILOSOFIA ===== -->
+<section id="about" class="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-label">
+        <span class="overline">01 — Filosofia</span>
+      </div>
+      <div class="about-text">
+        <p>O ProspectaWealth <em>não busca leads.</em> Ele revela o que estava lá, mas ninguém tinha juntado. Pega dados públicos espalhados — CNPJ, capital social, sócios, endereços, idade, gerações familiares, holdings, histórico — e os conecta em uma narrativa patrimonial completa.</p>
+        <p>É um <em>instrumento de trabalho</em> com herança editorial. Mais próximo de um Financial Times digital do que de um dashboard de startup. Cada lead é uma história sendo contada com dados.</p>
+        <div class="about-tags">
+          <span class="about-tag">Wealth Intelligence</span>
+          <span class="about-tag">SaaS B2B</span>
+          <span class="about-tag">Web App</span>
+          <span class="about-tag">Editorial UX</span>
+          <span class="about-tag">Data-driven</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS / BLOCOS ===== -->
+<section class="dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">02 — Estrutura do brandbook</span>
+      </div>
+      <h2 class="section-h">Os blocos deste <em>manual.</em></h2>
+      <p class="section-lead">O brandbook está organizado em seções consultáveis. Use a navegação no topo para saltar entre elas. Cada bloco contém regras técnicas + exemplos aplicados.</p>
+    </div>
+
+    <div class="process-track">
+      <div class="process-card">
+        <div>
+          <div class="process-num">i.</div>
+          <div class="process-title">Filosofia &amp; tom</div>
+        </div>
+        <div class="process-desc">Posicionamento, voz, referências.</div>
+      </div>
+      <div class="process-card">
+        <div>
+          <div class="process-num">ii.</div>
+          <div class="process-title">Cores</div>
+        </div>
+        <div class="process-desc">5 primárias, 3 funcionais, variações.</div>
+      </div>
+      <div class="process-card">
+        <div>
+          <div class="process-num">iii.</div>
+          <div class="process-title">Tipografia</div>
+        </div>
+        <div class="process-desc">Playfair, Inter, JetBrains Mono.</div>
+      </div>
+      <div class="process-card">
+        <div>
+          <div class="process-num">iv.</div>
+          <div class="process-title">Profundidade</div>
+        </div>
+        <div class="process-desc">Superfícies, bordas, glass elegante.</div>
+      </div>
+      <div class="process-card">
+        <div>
+          <div class="process-num">v.</div>
+          <div class="process-title">Componentes</div>
+        </div>
+        <div class="process-desc">Botões, badges, cards, inputs.</div>
+      </div>
+      <div class="process-card">
+        <div>
+          <div class="process-num">vi.</div>
+          <div class="process-title">Aplicações</div>
+        </div>
+        <div class="process-desc">Mockups reais e padrões de tela.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COLORS ===== -->
+<section id="colors">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">03 — Paleta de cores</span>
+      </div>
+      <h2 class="section-h">Cinco cores primárias. Três <em>funcionais.</em></h2>
+      <p class="section-lead">A paleta é deliberadamente terrosa — petróleo profundo, cobre envelhecido, cremes quentes. Calibrada para uso prolongado em notebook sem cansar a vista. Nenhuma cor padrão de SaaS de 2024 entra aqui.</p>
+    </div>
+
+    <!-- Primary palette -->
+    <div class="overline" style="margin-bottom:18px">Cores primárias</div>
+    <div class="palette-grid">
+      <div class="swatch">
+        <div class="swatch-color" style="background:#1F3645">
+          <div class="swatch-label light">PRIMARY</div>
+        </div>
+        <div class="swatch-meta">
+          <div class="swatch-name">Petróleo</div>
+          <div class="swatch-hex">#1F3645</div>
+          <div class="swatch-use">Textos principais, headers, sidebars, áreas institucionais</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#C28930">
+          <div class="swatch-label light">ACCENT</div>
+        </div>
+        <div class="swatch-meta">
+          <div class="swatch-name">Cobre</div>
+          <div class="swatch-hex">#C28930</div>
+          <div class="swatch-use">CTAs primárias, itálico editorial, métricas-chave</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color has-border" style="background:#F5F0E8">
+          <div class="swatch-label dark">CANVAS</div>
+        </div>
+        <div class="swatch-meta">
+          <div class="swatch-name">Creme</div>
+          <div class="swatch-hex">#F5F0E8</div>
+          <div class="swatch-use">Fundo principal de telas, leitura prolongada</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#6B7B85">
+          <div class="swatch-label light">NEUTRAL</div>
+        </div>
+        <div class="swatch-meta">
+          <div class="swatch-name">Cinza-azul</div>
+          <div class="swatch-hex">#6B7B85</div>
+          <div class="swatch-use">Textos secundários, labels, ícones, divisores</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color has-border" style="background:#FBF8F2">
+          <div class="swatch-label dark">SURFACE</div>
+        </div>
+        <div class="swatch-meta">
+          <div class="swatch-name">Marfim</div>
+          <div class="swatch-hex">#FBF8F2</div>
+          <div class="swatch-use">Cards e superfícies elevadas sobre creme</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Functional palette -->
+    <div class="overline" style="margin-bottom:18px">Estados funcionais</div>
+    <div class="palette-functional">
+      <div class="func-swatch">
+        <div class="func-block" style="background:#6B8E5A"></div>
+        <div>
+          <div class="func-meta-name">Sálvia · Sucesso</div>
+          <div class="func-meta-hex">#6B8E5A</div>
+          <div class="func-meta-use">Status positivo, scores altos, confirmações</div>
+        </div>
+      </div>
+      <div class="func-swatch">
+        <div class="func-block" style="background:#C28930"></div>
+        <div>
+          <div class="func-meta-name">Cobre · Atenção</div>
+          <div class="func-meta-hex">#C28930</div>
+          <div class="func-meta-use">Dados parciais, avisos, ação primária</div>
+        </div>
+      </div>
+      <div class="func-swatch">
+        <div class="func-block" style="background:#A84C3C"></div>
+        <div>
+          <div class="func-meta-name">Tijolo · Erro</div>
+          <div class="func-meta-hex">#A84C3C</div>
+          <div class="func-meta-use">Falhas, alertas críticos, ação destrutiva</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== TYPOGRAPHY ===== -->
+<section id="type" style="background:var(--marfim)">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">04 — Tipografia</span>
+      </div>
+      <h2 class="section-h">Três famílias com função clara. Nada de <em>improviso.</em></h2>
+      <p class="section-lead">Cada fonte resolve um problema específico de leitura. Playfair carrega a personalidade editorial. Inter sustenta a densidade de UI. JetBrains Mono garante alinhamento de dados. Não substitua uma pela outra.</p>
+    </div>
+
+    <div class="type-grid">
+      <div class="type-card">
+        <div class="type-tag">Display</div>
+        <div class="type-sample type-sample-display">Playfair</div>
+        <div class="type-sub type-sub-italic">Display Italic</div>
+        <div class="type-desc">Serif elegante com itálico real desenhado. Carrega a alma editorial da marca em títulos e frases descritivas.</div>
+        <div class="type-use-label">USO</div>
+        <div class="type-use-text">Nomes de família, headlines, números monumentais, taglines, itálico editorial</div>
+      </div>
+      <div class="type-card">
+        <div class="type-tag">UI &amp; Texto</div>
+        <div class="type-sample type-sample-body">Inter</div>
+        <div class="type-sub">Regular &amp; Medium</div>
+        <div class="type-desc">Uma única família sans-serif com pesos calibrados. Padrão de SaaS premium — mantém consistência absoluta em densidade de informação.</div>
+        <div class="type-use-label">USO</div>
+        <div class="type-use-text">Botões, labels, corpo de texto, navegação, descrições, microcopy</div>
+      </div>
+      <div class="type-card">
+        <div class="type-tag">Dados</div>
+        <div class="type-sample type-sample-mono">JetBrains</div>
+        <div class="type-sub">Mono</div>
+        <div class="type-desc">Largura fixa garante alinhamento perfeito em tabelas e listas de dados. Padrão de produtos sérios com densidade técnica.</div>
+        <div class="type-use-label">USO</div>
+        <div class="type-use-text">CNPJ, CPF, IDs, valores monetários, datas técnicas</div>
+      </div>
+    </div>
+
+    <!-- Type scale -->
+    <div class="overline" style="margin-bottom:18px">Escala tipográfica</div>
+    <div class="type-scale">
+      <div class="type-scale-row">
+        <div class="type-scale-name">display-xl</div>
+        <div class="type-scale-size">56 / 1.05</div>
+        <div style="font-family:Playfair Display;font-size:56px;font-weight:500;letter-spacing:-0.02em;line-height:1.05">Família Gazzoni</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">display-lg</div>
+        <div class="type-scale-size">40 / 1.1</div>
+        <div style="font-family:Playfair Display;font-size:40px;font-weight:500;letter-spacing:-0.02em">Família Gazzoni</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">display-md</div>
+        <div class="type-scale-size">28 / 1.15</div>
+        <div style="font-family:Playfair Display;font-size:28px;font-weight:500;letter-spacing:-0.02em">Família Gazzoni</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">display-italic</div>
+        <div class="type-scale-size">22 / 1.2</div>
+        <div style="font-family:Playfair Display;font-style:italic;font-size:22px;font-weight:500;color:var(--cobre)">três gerações, um patrimônio</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">heading-lg</div>
+        <div class="type-scale-size">18 / 1.3</div>
+        <div style="font-size:18px;font-weight:500">Sócios identificados</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">body-lg</div>
+        <div class="type-scale-size">15 / 1.6</div>
+        <div style="font-size:15px">A família opera quatro empresas conectadas em São Paulo e Minas Gerais.</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">body-md</div>
+        <div class="type-scale-size">13 / 1.6</div>
+        <div style="font-size:13px">A família opera quatro empresas conectadas em São Paulo e Minas Gerais.</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">caption</div>
+        <div class="type-scale-size">11 / 1.4</div>
+        <div style="font-size:11px;color:var(--cinza-azul)">São Paulo, SP · 45 anos de história</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">overline</div>
+        <div class="type-scale-size">10 / 1.3</div>
+        <div style="font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--cinza-azul)">ICP 1 · ULTRA HNW</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">data-lg</div>
+        <div class="type-scale-size">18 / 1.2</div>
+        <div style="font-family:JetBrains Mono;font-size:18px;font-weight:500">R$ 3.500.000</div>
+      </div>
+      <div class="type-scale-row">
+        <div class="type-scale-name">data-md</div>
+        <div class="type-scale-size">13 / 1.4</div>
+        <div style="font-family:JetBrains Mono;font-size:13px;font-weight:500">50.448.513/0001-38</div>
+      </div>
+    </div>
+
+    <!-- Hierarchy live example -->
+    <div class="overline" style="margin-bottom:18px">Hierarquia em ação · exemplo real</div>
+    <div class="type-example">
+      <div style="font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--cobre);margin-bottom:14px">ICP 1 · ULTRA HNW</div>
+      <div style="font-family:Playfair Display;font-size:44px;font-weight:500;letter-spacing:-0.02em;line-height:1.05;color:var(--petroleo)">Família Gazzoni</div>
+      <div style="font-family:Playfair Display;font-style:italic;font-size:22px;color:var(--cobre);margin-top:6px;font-weight:500">três gerações, um patrimônio</div>
+      <p style="font-size:15px;color:var(--petroleo);margin-top:20px;line-height:1.7;max-width:680px">A família Gazzoni opera quatro empresas conectadas em São Paulo e Minas Gerais. Patriarca Antonio Sérgio, 73, fundou a Sertex Engenharia em 1979 e mantém controle direto sobre as decisões estratégicas. O capital declarado é de <span style="font-family:JetBrains Mono;font-weight:500;font-size:14px">R$ 3.500.000</span> mas os ativos consolidados provavelmente ultrapassam essa marca.</p>
+      <div style="display:flex;gap:48px;margin-top:28px;padding-top:24px;border-top:0.5px solid var(--b-subtle)">
+        <div>
+          <div style="font-size:10px;font-weight:500;letter-spacing:0.10em;text-transform:uppercase;color:var(--cinza-azul)">CNPJ Principal</div>
+          <div style="font-family:JetBrains Mono;font-size:13px;color:var(--petroleo);margin-top:6px;font-weight:500">50.448.513/0001-38</div>
+        </div>
+        <div>
+          <div style="font-size:10px;font-weight:500;letter-spacing:0.10em;text-transform:uppercase;color:var(--cinza-azul)">Fundação</div>
+          <div style="font-family:JetBrains Mono;font-size:13px;color:var(--petroleo);margin-top:6px;font-weight:500">19.09.1979</div>
+        </div>
+        <div>
+          <div style="font-size:10px;font-weight:500;letter-spacing:0.10em;text-transform:uppercase;color:var(--cinza-azul)">Score ICP</div>
+          <div style="font-family:Playfair Display;font-size:20px;color:var(--petroleo);margin-top:2px;font-weight:500">94 <span style="font-family:Inter;font-size:12px;color:var(--cinza-azul);font-weight:400">/ 100</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== DEPTH / GLASS ===== -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">05 — Sistema de profundidade</span>
+      </div>
+      <h2 class="section-h">Profundidade vem de cor, <em>não de blur.</em></h2>
+      <p class="section-lead">Cards e superfícies se diferenciam por tom (Marfim sobre Creme), não por sombra colorida. Glassmorphism existe — mas só onde realmente agrega valor.</p>
+    </div>
+
+    <div class="comp-row">
+      <div class="comp-box">
+        <div class="comp-tag">Hierarquia de superfícies</div>
+        <div class="depth-stack">
+          <div class="depth-card depth-c0">
+            <div class="depth-label">Camada 0 · Canvas</div>
+            <div class="depth-value">Creme #F5F0E8</div>
+          </div>
+          <div class="depth-card depth-c1">
+            <div class="depth-label">Camada 1 · Card</div>
+            <div class="depth-value">Marfim #FBF8F2</div>
+          </div>
+          <div class="depth-card depth-c2">
+            <div class="depth-label">Camada 2 · Overlay</div>
+            <div class="depth-value">Marfim + sombra</div>
+          </div>
+        </div>
+        <div class="comp-note">Diferença sutil entre Creme e Marfim cria hierarquia sem precisar de borda forte ou sombra colorida. Sombras existem mas são neutras (rgba petróleo) e discretas.</div>
+      </div>
+
+      <div class="comp-box">
+        <div class="comp-tag">Glassmorphism · uso pontual elegante</div>
+        <div class="glass-stage">
+          <div class="glass-card">
+            <div class="glass-card-label">Capital ativo total</div>
+            <div class="glass-card-value">R$ 3,5 Mi</div>
+            <div class="glass-card-meta">4 empresas ativas · 2 baixadas</div>
+          </div>
+        </div>
+        <div class="comp-note">Glass é permitido em headers flutuantes, overlays sobre conteúdo denso ou hero institucional. Nunca em cards padrão. Aqui o blur faz sentido porque há contexto colorido atrás justificando o efeito.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMPONENTS ===== -->
+<section id="components" style="background:var(--marfim)">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">06 — Componentes</span>
+      </div>
+      <h2 class="section-h">Botões tipo <em>carimbo.</em> Cantos contidos. Sem pirotecnia.</h2>
+      <p class="section-lead">Cada componente segue a mesma filosofia: cor sólida, borda fina, raio de 4 a 10px, peso editorial. Nada de gradiente ou sombra colorida.</p>
+    </div>
+
+    <!-- Buttons -->
+    <div class="comp-row">
+      <div class="comp-box">
+        <div class="comp-tag">Botões</div>
+        <div class="comp-stage">
+          <button class="btn btn-primary">Iniciar abordagem</button>
+          <button class="btn btn-secondary">Ver dossiê completo</button>
+          <button class="btn btn-ghost">Cancelar</button>
+          <button class="btn btn-destructive">Excluir lead</button>
+        </div>
+        <div class="comp-note">Primário cobre para uma ação por contexto. Secundário transparente com borda fina. Ghost para ações terciárias. Destrutivo apenas para ações irreversíveis.</div>
+      </div>
+
+      <div class="comp-box">
+        <div class="comp-tag">Badges &amp; Tags</div>
+        <div class="comp-stage" style="flex-direction:column;align-items:flex-start;padding:32px">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <span class="badge badge-icp">ICP 1 · ULTRA HNW</span>
+            <span class="badge badge-success"><span class="badge-success-dot"></span>Qualificado</span>
+            <span class="badge badge-warn">Dados parciais</span>
+            <span class="badge badge-error">Falha API</span>
+            <span class="badge badge-cobre">Contato primário</span>
+          </div>
+        </div>
+        <div class="comp-note">Badge ICP é tipográfica pura, sem fundo. Estados funcionais usam fundo + borda sutis na cor correspondente. Texto sempre em peso 500.</div>
+      </div>
+    </div>
+
+    <div class="comp-row">
+      <div class="comp-box">
+        <div class="comp-tag">Inputs</div>
+        <div class="comp-stage" style="flex-direction:column;gap:14px;align-items:flex-start;padding:32px">
+          <input class="inp" placeholder="Buscar família, CNPJ ou sócio..." />
+          <input class="inp mono" placeholder="00.000.000/0000-00" />
+        </div>
+        <div class="comp-note">Input padrão em Inter, input de dados em JetBrains Mono. Focus state usa cobre com glow sutil. Placeholder em 40% de opacidade.</div>
+      </div>
+
+      <div class="comp-box">
+        <div class="comp-tag">Iconografia · Phosphor Duotone</div>
+        <div class="comp-stage" style="gap:24px">
+          <svg width="32" height="32" viewBox="0 0 32 32">
+            <circle cx="13" cy="13" r="8" fill="#C28930" opacity="0.25"/>
+            <circle cx="13" cy="13" r="8" fill="none" stroke="#1F3645" stroke-width="2.5"/>
+            <line x1="19" y1="19" x2="26" y2="26" stroke="#1F3645" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <svg width="32" height="32" viewBox="0 0 32 32">
+            <rect x="4" y="7" width="24" height="3" fill="#1F3645"/>
+            <rect x="4" y="14" width="24" height="3" fill="#1F3645" opacity="0.5"/>
+            <rect x="4" y="21" width="16" height="3" fill="#C28930"/>
+          </svg>
+          <svg width="32" height="32" viewBox="0 0 32 32">
+            <circle cx="16" cy="11" r="5" fill="#1F3645"/>
+            <path d="M5 28c0-6.1 4.9-11 11-11s11 4.9 11 11" fill="#C28930" opacity="0.3"/>
+            <path d="M5 28c0-6.1 4.9-11 11-11s11 4.9 11 11" fill="none" stroke="#1F3645" stroke-width="2.5"/>
+          </svg>
+          <svg width="32" height="32" viewBox="0 0 32 32">
+            <rect x="4" y="18" width="5" height="10" fill="#1F3645"/>
+            <rect x="13" y="12" width="5" height="16" fill="#1F3645"/>
+            <rect x="22" y="6" width="5" height="22" fill="#C28930"/>
+          </svg>
+          <svg width="32" height="32" viewBox="0 0 32 32">
+            <path d="M6 6L26 26 M26 6L6 26" stroke="#1F3645" stroke-width="2.5" stroke-linecap="round" opacity="0"/>
+            <circle cx="16" cy="16" r="11" fill="none" stroke="#1F3645" stroke-width="2"/>
+            <line x1="16" y1="11" x2="16" y2="18" stroke="#C28930" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="16" y1="11" x2="20" y2="14" stroke="#1F3645" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="comp-note">Use Phosphor Duotone com cor cobre embutida como acento. Nunca Lucide, Feather, Heroicons Outline ou outras bibliotecas de tracinho fino.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== CULTIVAR / EVITAR ===== -->
+<section class="dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">07 — Filosofia visual</span>
+      </div>
+      <h2 class="section-h">Cultivar / <em>Evitar.</em> Diretriz dura.</h2>
+      <p class="section-lead">A regra anti-IA do brandbook. Quando estiver em dúvida sobre uma escolha visual, consulte este painel. Ele existe para evitar que o produto caia no padrão SaaS genérico de 2024.</p>
+    </div>
+
+    <div class="ce-grid">
+      <!-- Botões -->
+      <div class="ce-card ce-card-evitar">
+        <div class="ce-tag ce-tag-evitar">NÃO</div>
+        <div class="ce-h ce-h-evitar">Botões shadcn padrão</div>
+        <div class="ce-sub">Gradiente roxo, sombra colorida</div>
+        <div class="ce-demo ce-demo-light">
+          <button class="bad-button">Continue →</button>
+        </div>
+        <div class="ce-note">Roxo Tailwind, gradiente vertical, sombra colorida saindo embaixo. Esse exato botão está em milhares de produtos.</div>
+      </div>
+      <div class="ce-card ce-card-cultivar">
+        <div class="ce-tag ce-tag-cultivar">SIM</div>
+        <div class="ce-h ce-h-cultivar">Botão tipo carimbo</div>
+        <div class="ce-sub">Cor sólida, cantos contidos</div>
+        <div class="ce-demo ce-demo-light">
+          <button class="btn btn-primary">Iniciar abordagem</button>
+          <button class="btn btn-secondary">Cancelar</button>
+        </div>
+        <div class="ce-note">Sem gradiente. Sem sombra. Raio pequeno — parece carimbo, não bolha. Texto em peso médio. Cor sólida sem brilho.</div>
+      </div>
+
+      <!-- Glass -->
+      <div class="ce-card ce-card-evitar">
+        <div class="ce-tag ce-tag-evitar">NÃO</div>
+        <div class="ce-h ce-h-evitar">Glassmorphism colorido</div>
+        <div class="ce-sub">Gradiente pastel + blur exagerado</div>
+        <div class="ce-demo ce-demo-bad-glass">
+          <div style="background:rgba(255,255,255,0.45);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.6);border-radius:10px;padding:14px 18px;box-shadow:0 8px 24px rgba(0,0,0,0.06)">
+            <div style="font-size:11px;color:rgba(255,255,255,0.9);font-weight:500">Saldo total</div>
+            <div style="font-size:22px;font-weight:600;color:#FFFFFF;margin-top:2px">$ 12,847</div>
+          </div>
+        </div>
+        <div class="ce-note">Visto em todo template de Figma. Gradiente rosa-azul-roxo, blur exagerado, transparência absurda. Não tem peso.</div>
+      </div>
+      <div class="ce-card ce-card-cultivar">
+        <div class="ce-tag ce-tag-cultivar">SIM</div>
+        <div class="ce-h ce-h-cultivar">Superfície com peso</div>
+        <div class="ce-sub">Cor sólida, borda fina sutil</div>
+        <div class="ce-demo ce-demo-good-glass">
+          <div style="background:#F5F0E8;border-radius:8px;padding:14px 18px;border:0.5px solid rgba(31,54,69,0.08)">
+            <div style="font-size:11px;color:var(--cinza-azul);font-weight:500">Capital declarado</div>
+            <div style="font-family:Playfair Display;font-size:24px;color:var(--petroleo);font-weight:500;margin-top:2px;letter-spacing:-0.01em">R$ 3,5 <span style="font-size:12px;color:var(--cinza-azul);font-family:Inter;font-weight:400">Mi</span></div>
+          </div>
+        </div>
+        <div class="ce-note">Card opaco sobre fundo opaco. Profundidade vem da diferença de cor, não de blur. Parece papel sobre mesa, não vidro.</div>
+      </div>
+
+      <!-- Empty state -->
+      <div class="ce-card ce-card-evitar">
+        <div class="ce-tag ce-tag-evitar">NÃO</div>
+        <div class="ce-h ce-h-evitar">Empty state infantilizado</div>
+        <div class="ce-sub">Emoji + "Oops!" + tom amigável</div>
+        <div class="ce-demo ce-demo-light">
+          <div class="bad-empty">
+            <div class="bad-empty-emoji">📋</div>
+            <div class="bad-empty-h">Oops! Nothing here yet</div>
+            <div class="bad-empty-p">Get started by creating your first item!</div>
+          </div>
+        </div>
+        <div class="ce-note">Emoji ou ilustração colorida + "Oops!" + exclamação + tom infantilizado. Comum em apps de consumer/produtividade.</div>
+      </div>
+      <div class="ce-card ce-card-cultivar">
+        <div class="ce-tag ce-tag-cultivar">SIM</div>
+        <div class="ce-h ce-h-cultivar">Empty state editorial</div>
+        <div class="ce-sub">Tipografia + frase descritiva</div>
+        <div class="ce-demo ce-demo-light">
+          <div class="good-empty">
+            <div class="good-empty-h">Ainda não há leads neste pipeline.</div>
+            <div class="good-empty-p">Importe um CSV ou inicie uma busca por CNPJ, segmento ou faixa patrimonial.</div>
+          </div>
+        </div>
+        <div class="ce-note">Sem ilustração. Sem emoji. Frase em itálico Playfair, descrição técnica em Inter. Trata o usuário como profissional adulto.</div>
+      </div>
+    </div>
+
+    <div class="quote-block" style="background:rgba(245,240,232,0.06);border-left-color:var(--cobre)">
+      <p style="color:var(--creme)">"O ProspectaWealth não parece um SaaS de 2024. Parece um instrumento de trabalho com herança editorial — mais próximo de um Financial Times digital do que de um dashboard de startup."</p>
+      <cite style="color:var(--cobre)">Filosofia em uma frase · diretriz registrada</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ===== APLICAÇÕES REAIS - GAZZONI CARD ===== -->
+<section id="aplicacoes">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">08 — Aplicações reais · Card de lead</span>
+      </div>
+      <h2 class="section-h">A família Gazzoni, <em>renderizada.</em></h2>
+      <p class="section-lead">Aplicação real do sistema visual em um card de lead familiar. Usa dados verdadeiros do dossiê para mostrar como tipografia, cores, badges e métricas se comportam em contexto operacional.</p>
+    </div>
+
+    <div class="gz-card">
+      <div class="gz-bar">
+        <div class="gz-bar-icon">
+          <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5 L4 7 L8 3" fill="none" stroke="#FBF8F2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="gz-bar-text"><b>3 leads qualificados</b> foram adicionados ao seu pipeline · agora</div>
+        <div class="gz-bar-link">Ver</div>
+      </div>
+
+      <div class="gz-header">
+        <div class="gz-header-flex">
+          <div>
+            <div class="gz-meta">
+              <span class="badge badge-icp">ICP 1 · ULTRA HNW</span>
+              <span class="badge badge-success"><span class="badge-success-dot"></span>Qualificado</span>
+              <span class="badge badge-warn">Dados parciais</span>
+            </div>
+            <div class="gz-name">Família Gazzoni</div>
+            <div class="gz-tagline">três gerações, um patrimônio</div>
+            <div class="gz-location">São Paulo, SP · Engenharia · Agropecuária · Holdings · 45+ anos de história</div>
+          </div>
+          <div class="gz-header-right">
+            <div class="gz-capital">R$ 3,5<span>Mi</span></div>
+            <div class="gz-capital-label">Capital declarado</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gz-metrics">
+        <div class="gz-metric">
+          <div class="gz-metric-v">4</div>
+          <div class="gz-metric-l">Empresas ativas</div>
+        </div>
+        <div class="gz-metric">
+          <div class="gz-metric-v">2</div>
+          <div class="gz-metric-l">Sócios principais</div>
+        </div>
+        <div class="gz-metric">
+          <div class="gz-metric-v gold">1979</div>
+          <div class="gz-metric-l">Fundação do grupo</div>
+        </div>
+        <div class="gz-metric">
+          <div class="gz-metric-v green">94<span style="font-family:Inter;font-size:11px;color:var(--cinza-azul);font-weight:400">/100</span></div>
+          <div class="gz-metric-l">Score ICP</div>
+        </div>
+      </div>
+
+      <div class="gz-contact">
+        <div class="gz-contact-row">
+          <div class="gz-avatar">AG</div>
+          <div class="gz-contact-meta">
+            <div class="gz-contact-name">André Gazzoni</div>
+            <div class="gz-contact-role">37 anos · 2ª geração · Sócio Agrofour Holding 25%</div>
+          </div>
+          <span class="badge badge-cobre">CONTATO PRIMÁRIO</span>
+        </div>
+        <div class="gz-contact-quote">"Perfil mais acessível digitalmente — e-mail ativo, telefone PLUS com contato recente. Provável responsável pela modernização e gestão da Agrofour Holding."</div>
+      </div>
+
+      <div class="gz-footer">
+        <button class="btn btn-primary">Iniciar abordagem</button>
+        <button class="btn btn-secondary">Ver dossiê completo</button>
+        <div class="gz-footer-info">
+          <span class="gz-footer-dot"></span>
+          Atualizado há 2 min
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== APLICAÇÕES - DOSSIE COMPLETO ===== -->
+<section style="background:var(--marfim)">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">09 — Aplicações reais · Dossiê completo</span>
+      </div>
+      <h2 class="section-h">Da listagem ao <em>retrato.</em></h2>
+      <p class="section-lead">Quando o usuário clica em "Ver dossiê completo", abre a página do retrato consolidado. Aqui o sistema mostra a aplicação de blocos editoriais densos: empresas, rede familiar e linha do tempo.</p>
+    </div>
+
+    <div class="dossie">
+      <aside class="dossie-side">
+        <div class="dossie-side-h">Dossiê · navegação</div>
+        <div class="dossie-side-item active">Resumo da oportunidade</div>
+        <div class="dossie-side-item">Sócios identificados</div>
+        <div class="dossie-side-item">Portfólio empresarial</div>
+        <div class="dossie-side-item">Rede familiar</div>
+        <div class="dossie-side-item">Linha do tempo</div>
+        <div class="dossie-side-item">Insight estratégico</div>
+      </aside>
+
+      <div class="dossie-content">
+
+        <div class="dossie-block">
+          <h3>Resumo da <em>oportunidade.</em></h3>
+          <p class="lead">Família Gazzoni é um grupo familiar paulistano com 45+ anos de história empresarial. Reúne <span style="font-family:JetBrains Mono;font-weight:500;font-style:normal;color:var(--petroleo)">R$ 3,5 Mi</span> em capital declarado com ativos reais provavelmente superiores — perfil típico de família que organizou patrimônio via holding mas ainda não conta com gestão patrimonial profissional.</p>
+          <p>O patriarca <strong>Antonio Sérgio</strong> (73 anos, Engenheiro Civil) fundou a Sertex Engenharia em 1979 — empresa de impermeabilização e acabamento ainda ativa. Em paralelo, mantém a Barra Grande Agropecuária (1981) com cultivo de soja e criação de bovinos em MG. A Agrofour Holding (2004) aparece como veículo de organização patrimonial de segunda geração, com participação de <strong>André Gazzoni</strong>.</p>
+        </div>
+
+        <div class="dossie-block">
+          <h3>Portfólio <em>empresarial.</em></h3>
+          <div style="font-size:12px;color:var(--cinza-azul);margin-bottom:18px">4 empresas ativas · 2 baixadas · Capital total R$ 3,5 Mi</div>
+
+          <div class="biz-card">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px">
+              <div>
+                <div class="biz-name">Sertex Engenharia Ltda.</div>
+                <div class="biz-cnpj">50.448.513/0001-38 · 97% Antonio Sérgio</div>
+              </div>
+              <span class="badge badge-success"><span class="badge-success-dot"></span>Ativa</span>
+            </div>
+            <div class="biz-stats">
+              <div>
+                <div class="biz-stat-l">Capital declarado</div>
+                <div class="biz-stat-v">R$ 0</div>
+              </div>
+              <div>
+                <div class="biz-stat-l">Fundação</div>
+                <div class="biz-stat-v">19.09.1979</div>
+              </div>
+              <div>
+                <div class="biz-stat-l">Sede</div>
+                <div class="biz-stat-v" style="font-family:Inter;font-weight:400;font-size:12px;color:var(--cinza-azul)">São Paulo, SP</div>
+              </div>
+              <div>
+                <div class="biz-stat-l">CNAE principal</div>
+                <div class="biz-stat-v" style="font-family:Inter;font-weight:400;font-size:12px;color:var(--cinza-azul)">43.30-4-99 Acabamento</div>
+              </div>
+            </div>
+            <div class="biz-desc">Ativo fundador do grupo. Especializada em impermeabilização e acabamento da construção civil, com mais de 45 anos no mercado paulistano. O endereço comercial (R. Dr. Guilherme Bannitz, 146 — Itaim Bibi) sinaliza presença em bairro nobre de SP.</div>
+          </div>
+
+          <div class="biz-card">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px">
+              <div>
+                <div class="biz-name">Agrofour Holding Ltda.</div>
+                <div class="biz-cnpj">07.032.280/0001-69 · 25% André Gazzoni</div>
+              </div>
+              <span class="badge badge-success"><span class="badge-success-dot"></span>Ativa</span>
+            </div>
+            <div class="biz-stats">
+              <div>
+                <div class="biz-stat-l">Capital social</div>
+                <div class="biz-stat-v">R$ 2,4 Mi</div>
+              </div>
+              <div>
+                <div class="biz-stat-l">Fundação</div>
+                <div class="biz-stat-v">15.03.2004</div>
+              </div>
+              <div>
+                <div class="biz-stat-l">Sede</div>
+                <div class="biz-stat-v" style="font-family:Inter;font-weight:400;font-size:12px;color:var(--cinza-azul)">São Paulo, SP</div>
+              </div>
+              <div>
+                <div class="biz-stat-l">Participação André</div>
+                <div class="biz-stat-v">R$ 593 K</div>
+              </div>
+            </div>
+            <div class="biz-desc">Constituída em 2004 como veículo de reorganização patrimonial — 25 anos após a fundação da Sertex. André detém 25%, sugerindo divisão entre os demais membros da família. <strong style="color:var(--cobre);font-weight:500">Momento de organização patrimonial já iniciado — oportunidade de gestão profissional.</strong></div>
+          </div>
+        </div>
+
+        <div class="dossie-block">
+          <h3>Rede <em>familiar.</em></h3>
+          <div style="font-size:12px;color:var(--cinza-azul);margin-bottom:24px">9 membros identificados · 3 gerações</div>
+          <div class="ftree">
+            <div class="ftree-row">
+              <div class="ftree-row-h">— Geração fundadora</div>
+              <div class="ftree-members">
+                <div class="ftree-pill"><div class="ftree-avatar">AS</div><div class="ftree-pill-name">Antonio Sérgio Gazzoni</div></div>
+                <div class="ftree-pill"><div class="ftree-avatar">EG</div><div class="ftree-pill-name">Elza Maria Camargo Gazzoni</div></div>
+              </div>
+            </div>
+            <div class="ftree-row">
+              <div class="ftree-row-h">— 2ª geração (filhos)</div>
+              <div class="ftree-members">
+                <div class="ftree-pill"><div class="ftree-avatar gen2">AG</div><div class="ftree-pill-name">André Gazzoni</div></div>
+                <div class="ftree-pill"><div class="ftree-avatar gen2">AA</div><div class="ftree-pill-name">Adriana Gazzoni Akutsu</div></div>
+                <div class="ftree-pill"><div class="ftree-avatar gen2">BT</div><div class="ftree-pill-name">Beatriz Gazzoni Taurisano</div></div>
+                <div class="ftree-pill"><div class="ftree-avatar gen2">PS</div><div class="ftree-pill-name">Paula Gazzoni Serio</div></div>
+              </div>
+            </div>
+            <div class="ftree-row">
+              <div class="ftree-row-h">— Família materna (Camargo)</div>
+              <div class="ftree-members">
+                <div class="ftree-pill"><div class="ftree-avatar">AN</div><div class="ftree-pill-name">Agueda Neves Camargo</div></div>
+                <div class="ftree-pill"><div class="ftree-avatar">AN</div><div class="ftree-pill-name">Arnaldo Neves Camargo</div></div>
+              </div>
+            </div>
+          </div>
+          <p style="margin-top:24px;font-size:13px;color:var(--cinza-azul);line-height:1.7"><em style="font-family:Playfair Display;color:var(--cobre);font-weight:500">Insight estratégico:</em> a família tem estrutura multigeracional clara. Adriana já está ativa como sócia da Barra Grande, indicando envolvimento da 2ª geração. A criação da Agrofour Holding em 2004 sugere que o processo de planejamento sucessório <strong style="font-weight:500">já foi iniciado pela família</strong> — janela natural de entrada.</p>
+        </div>
+
+        <div class="dossie-block">
+          <h3>Linha do <em>tempo.</em></h3>
+          <div style="font-size:12px;color:var(--cinza-azul);margin-bottom:24px">45+ anos de história empresarial familiar</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">1979</div>
+              <div class="timeline-h">Fundação da Sertex Engenharia</div>
+              <div class="timeline-p">Antonio Sérgio, então com 27 anos e formado em Engenharia Civil, funda a Sertex Engenharia em São Paulo. Especialização em impermeabilização e acabamento da construção civil.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">1981</div>
+              <div class="timeline-h">Expansão para o agronegócio — Barra Grande</div>
+              <div class="timeline-p">Fundação da Barra Grande Agropecuária em Santa Fé de Minas/MG, com foco em cultivo de soja e criação de bovinos. Movimento clássico de empresário paulistano diversificando patrimônio em terras rurais.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2004</div>
+              <div class="timeline-h">Criação da Agrofour Holding · organização patrimonial</div>
+              <div class="timeline-p">Marco estratégico: constituição da holding com capital de R$ 2,4 Mi. André Gazzoni aparece com 25% — indicando que a 2ª geração foi inserida formalmente no patrimônio familiar. Sinal claro de planejamento sucessório em curso.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2026</div>
+              <div class="timeline-h">Estado atual — oportunidade identificada</div>
+              <div class="timeline-p">Grupo ativo com 3 empresas operacionais. Antonio Sérgio (73) ainda como administrador principal. André (37) posicionado como sucessor natural. Estrutura de holding já existe mas pode carecer de gestão profissional e planejamento de liquidez.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOGO USAGE ===== -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">10 — Logo · regras de uso</span>
+      </div>
+      <h2 class="section-h">A marca em <em>contexto.</em></h2>
+      <p class="section-lead">O símbolo é a combinação de P invertido + W + retículo de mira. Sempre que possível, use o lockup horizontal completo. O símbolo isolado é reservado para favicons e ícones.</p>
+    </div>
+
+    <div class="logo-apps">
+
+      <div class="logo-app creme">
+        <svg width="80" height="80" viewBox="0 0 120 120">
+          <line x1="14" y1="60" x2="34" y2="60" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="86" y1="60" x2="106" y2="60" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="60" y1="14" x2="60" y2="24" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="60" y1="96" x2="60" y2="106" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+          <g transform="translate(60 60)">
+            <circle cx="0" cy="-20" r="13" fill="none" stroke="#1F3645" stroke-width="6"/>
+            <line x1="0" y1="-7" x2="0" y2="22" stroke="#1F3645" stroke-width="6" stroke-linecap="square"/>
+            <polyline points="-20,10 -10,30 -2,14 6,30 16,10" fill="none" stroke="#1F3645" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+          </g>
+        </svg>
+        <div class="logo-app-label">Símbolo · fundo creme</div>
+      </div>
+
+      <div class="logo-app petroleo">
+        <svg width="80" height="80" viewBox="0 0 120 120">
+          <line x1="14" y1="60" x2="34" y2="60" stroke="#F5F0E8" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="86" y1="60" x2="106" y2="60" stroke="#F5F0E8" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="60" y1="14" x2="60" y2="24" stroke="#F5F0E8" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="60" y1="96" x2="60" y2="106" stroke="#F5F0E8" stroke-width="2.5" stroke-linecap="square"/>
+          <g transform="translate(60 60)">
+            <circle cx="0" cy="-20" r="13" fill="none" stroke="#C28930" stroke-width="6"/>
+            <line x1="0" y1="-7" x2="0" y2="22" stroke="#C28930" stroke-width="6" stroke-linecap="square"/>
+            <polyline points="-20,10 -10,30 -2,14 6,30 16,10" fill="none" stroke="#C28930" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+          </g>
+        </svg>
+        <div class="logo-app-label">App icon · fundo escuro</div>
+      </div>
+
+      <div class="logo-app cobre">
+        <svg width="80" height="80" viewBox="0 0 120 120">
+          <line x1="14" y1="60" x2="34" y2="60" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="86" y1="60" x2="106" y2="60" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="60" y1="14" x2="60" y2="24" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+          <line x1="60" y1="96" x2="60" y2="106" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+          <g transform="translate(60 60)">
+            <circle cx="0" cy="-20" r="13" fill="none" stroke="#1F3645" stroke-width="6"/>
+            <line x1="0" y1="-7" x2="0" y2="22" stroke="#1F3645" stroke-width="6" stroke-linecap="square"/>
+            <polyline points="-20,10 -10,30 -2,14 6,30 16,10" fill="none" stroke="#1F3645" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+          </g>
+        </svg>
+        <div class="logo-app-label">Símbolo · fundo cobre</div>
+      </div>
+
+    </div>
+
+    <div class="comp-box" style="margin-top:32px">
+      <div class="comp-tag">Lockup horizontal completo</div>
+      <div class="comp-stage" style="padding:48px;background:var(--creme)">
+        <div style="display:flex;align-items:center;gap:18px">
+          <svg width="48" height="48" viewBox="0 0 120 120">
+            <line x1="14" y1="60" x2="34" y2="60" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+            <line x1="86" y1="60" x2="106" y2="60" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+            <line x1="60" y1="14" x2="60" y2="24" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+            <line x1="60" y1="96" x2="60" y2="106" stroke="#1F3645" stroke-width="2.5" stroke-linecap="square"/>
+            <g transform="translate(60 60)">
+              <circle cx="0" cy="-20" r="13" fill="none" stroke="#1F3645" stroke-width="6"/>
+              <line x1="0" y1="-7" x2="0" y2="22" stroke="#1F3645" stroke-width="6" stroke-linecap="square"/>
+              <polyline points="-20,10 -10,30 -2,14 6,30 16,10" fill="none" stroke="#1F3645" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+            </g>
+          </svg>
+          <div>
+            <div style="font-size:24px;font-weight:500;letter-spacing:-0.015em;color:var(--petroleo)">Prospecta<span style="font-weight:300;color:var(--cobre)">Wealth</span></div>
+            <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--cinza-azul);margin-top:4px;font-weight:500">Patrimonial Intelligence</div>
+          </div>
+        </div>
+      </div>
+      <div class="comp-note">Versão principal para uso em headers, materiais institucionais e qualquer contexto onde há espaço. Símbolo 48px + texto Inter 24px + tagline opcional abaixo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TOM DE VOZ ===== -->
+<section id="voice" style="background:var(--marfim)">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">11 — Tom de voz</span>
+      </div>
+      <h2 class="section-h">Como o produto <em>fala.</em></h2>
+      <p class="section-lead">Tom editorial, adulto, contemplativo. Trata o usuário como profissional sofisticado. Nunca infantilizado, nunca corporativo morto, nunca exclamado. Mistura prosa editorial com dados técnicos precisos.</p>
+    </div>
+
+    <div class="voice-table">
+      <div class="voice-row header">
+        <div class="voice-cell label">Contexto</div>
+        <div class="voice-cell label">Errado</div>
+        <div class="voice-cell label">Certo</div>
+      </div>
+      <div class="voice-row">
+        <div class="voice-cell label">Empty state</div>
+        <div class="voice-cell wrong">Oops! Nada por aqui ainda 😅</div>
+        <div class="voice-cell right">Ainda não há leads neste pipeline.</div>
+      </div>
+      <div class="voice-row">
+        <div class="voice-cell label">Loading</div>
+        <div class="voice-cell wrong">Carregando...</div>
+        <div class="voice-cell right">Compondo dossiê.</div>
+      </div>
+      <div class="voice-row">
+        <div class="voice-cell label">Erro</div>
+        <div class="voice-cell wrong">Algo deu errado!</div>
+        <div class="voice-cell right">Falha ao buscar CPFs do quadro societário.</div>
+      </div>
+      <div class="voice-row">
+        <div class="voice-cell label">Sucesso</div>
+        <div class="voice-cell wrong">Yay! Lead criado!</div>
+        <div class="voice-cell right">Lead adicionado ao pipeline.</div>
+      </div>
+      <div class="voice-row">
+        <div class="voice-cell label">Confirmação</div>
+        <div class="voice-cell wrong">Tem certeza?</div>
+        <div class="voice-cell right">Esta ação não pode ser desfeita.</div>
+      </div>
+      <div class="voice-row">
+        <div class="voice-cell label">CTA primário</div>
+        <div class="voice-cell wrong">Clique aqui</div>
+        <div class="voice-cell right">Iniciar abordagem</div>
+      </div>
+    </div>
+
+    <div class="spacer-md"></div>
+
+    <!-- Glossário -->
+    <div class="overline" style="margin-bottom:18px">Nomenclatura interna · glossário</div>
+    <div class="gloss-grid">
+      <div class="gloss-card">
+        <div class="gloss-term">Lead</div>
+        <div class="gloss-def">Família ou pessoa identificada como prospect potencial.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Família</div>
+        <div class="gloss-def">Grupo familiar multigeracional como unidade de análise.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Dossiê</div>
+        <div class="gloss-def">Documento completo de uma família ou pessoa, com dados consolidados.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">ICP</div>
+        <div class="gloss-def">Ideal Customer Profile — score de qualificação do lead.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Score</div>
+        <div class="gloss-def">Pontuação 0–100 de adequação ao ICP.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Pipeline</div>
+        <div class="gloss-def">Coleção de leads em diferentes estágios.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Abordagem</div>
+        <div class="gloss-def">Início da relação comercial com um lead.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Capital declarado</div>
+        <div class="gloss-def">Soma do capital social das empresas ativas.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Quadro societário</div>
+        <div class="gloss-def">Lista de sócios pessoas físicas e jurídicas de uma empresa.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Enriquecimento</div>
+        <div class="gloss-def">Processo de buscar dados adicionais (mídia, LinkedIn, processos).</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">PLUS</div>
+        <div class="gloss-def">Indicador de telefone validado em base premium.</div>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-term">Insight estratégico</div>
+        <div class="gloss-def">Recomendação editorial gerada pelo app a partir dos dados consolidados.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHECKLIST ===== -->
+<section class="dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="section-tag-dot"></span>
+        <span class="overline">12 — Checklist de conformidade</span>
+      </div>
+      <h2 class="section-h">Antes de entregar <em>qualquer material.</em></h2>
+      <p class="section-lead">Use esta lista como guarda-corpo final. Se um item não estiver marcado, o material não está pronto para entrega.</p>
+    </div>
+
+    <div class="check-grid">
+      <div class="check-block">
+        <div class="check-h">Cores</div>
+        <ul class="check-list">
+          <li>Apenas cores da paleta (5 primárias + 3 funcionais + variações)</li>
+          <li>Nenhum gradiente colorido</li>
+          <li>Nenhuma sombra colorida (apenas rgba petróleo)</li>
+          <li>Fundo nunca em branco ou preto puro</li>
+          <li>Cobre apenas em CTAs, itálico editorial e métricas-chave</li>
+        </ul>
+      </div>
+
+      <div class="check-block">
+        <div class="check-h">Tipografia</div>
+        <ul class="check-list">
+          <li>Playfair Display em títulos e itálico editorial</li>
+          <li>Inter em UI, body, microcopy</li>
+          <li>JetBrains Mono em todos os dados numéricos</li>
+          <li>Hierarquia respeita escala definida</li>
+          <li>Sem Inter Bold (700) — usar Medium ou SemiBold</li>
+        </ul>
+      </div>
+
+      <div class="check-block">
+        <div class="check-h">Componentes</div>
+        <ul class="check-list">
+          <li>Border-radius máximo 14px</li>
+          <li>Bordas finas (0.5px / 1px) substituindo sombras coloridas</li>
+          <li>Botões sem gradiente nem sombra colorida</li>
+          <li>Ícones Phosphor (nunca Lucide, Feather, Heroicons Outline)</li>
+        </ul>
+      </div>
+
+      <div class="check-block">
+        <div class="check-h">Linguagem &amp; Logo</div>
+        <ul class="check-list">
+          <li>Microcopy adulto e editorial, sem exclamações</li>
+          <li>Nomenclatura do glossário respeitada</li>
+          <li>Sem emojis em UI ou estados do sistema</li>
+          <li>Logo na cor correta para o fundo</li>
+          <li>Glassmorphism apenas em contextos justificados</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-tagline">"Onde o patrimônio se revela."</div>
+        <div style="margin-top:16px;font-size:11px;color:rgba(245,240,232,0.5);letter-spacing:0.05em">ProspectaWealth · Patrimonial Intelligence</div>
+      </div>
+      <div class="footer-meta">
+        <div><b>Brandbook v1.0</b></div>
+        <div>Última atualização · 22 de maio de 2026</div>
+        <div style="margin-top:10px">Documento de marca consultável</div>
+        <div>Companion: prospectawealth-brandbook.md</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
